@@ -137,14 +137,14 @@
 <p>
   <a href="https://github.com/Ansh-2007-hub?tab=repositories"><picture>
     <source media="(max-width: 680px)" srcset="./assets/dashboard-mobile.svg">
-    <img src="./assets/dashboard.svg" width="100%" alt="9 public projects by primary language. 7 JavaScript and 2 TypeScript. 3 each in web and automation, everyday tools, and learning and experiments.">
+    <img src="./assets/dashboard.svg" width="100%" alt="9 public projects in 3 categories, 108 repository commits. Projects by language: JavaScript 7, HTML 7, CSS 6, TypeScript 4. Python for graphics, GLSL for shaders and YAML for automation.">
   </picture></a>
 </p>
 
 <details>
-  <summary><strong>How I grouped the projects</strong></summary>
+  <summary><strong>How I counted the projects and languages</strong></summary>
 
-<p><strong>Web and automation</strong> · AutoWeb, PixelForge, Classroom Auto-Solver</p><p><strong>Everyday tools</strong> · CircularX, Expense Quest, MediAlert</p><p><strong>Learning and experiments</strong> · Anveshi, ULTRON, Backend Tutorial</p><p>This December 2026 snapshot counts each project once by its primary language on GitHub. The profile repository is excluded.</p>
+<p><strong>Web and automation</strong> · AutoWeb, PixelForge, Classroom Auto-Solver</p><p><strong>Everyday tools</strong> · CircularX, Expense Quest, MediAlert</p><p><strong>Learning and experiments</strong> · Anveshi, ULTRON, Backend Tutorial</p><p>Each bar counts projects where GitHub detected that language. One project can appear in several bars. The 108 commits cover the nine default branches, including automated commits. The profile repository is excluded.</p><p>Examples from the code include the <a href="https://github.com/Ansh-2007-hub/ULTRON/blob/main/.github/assets/make_banner.py">Python banner script</a>, <a href="https://github.com/Ansh-2007-hub/ULTRON/blob/main/lib/orbScene.ts">GLSL shaders</a> and <a href="https://github.com/Ansh-2007-hub/Expense_Quest/blob/main/.github/workflows/ci.yml">YAML test workflow</a>.</p>
 
 </details>
 
