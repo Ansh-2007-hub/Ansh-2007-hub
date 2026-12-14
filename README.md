@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/ansh-garg-tech">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:PixelForge2207@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub/PixelForge">PixelForge</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/ansh-garg-tech">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:gargansh2207@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub/PixelForge">PixelForge</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub?tab=repositories">Repositories</a></p>
 
 <p>I’m <strong>Ansh Garg</strong>, a B.Tech Computer Science student at <strong>BMU</strong>. I’m based in New Delhi, India, where I run <a href="https://github.com/Ansh-2007-hub/PixelForge"><strong>PixelForge</strong></a>, my solo studio for web apps, AI tools and automation.</p>
 
@@ -125,7 +125,7 @@
 </details>
 
 <p>
-  <a href="mailto:PixelForge2207@gmail.com"><picture>
+  <a href="mailto:gargansh2207@gmail.com"><picture>
     <source media="(max-width: 680px)" srcset="./assets/connect-mobile.svg">
     <img src="./assets/connect.svg" width="100%" alt="Let’s build together. Email PixelForge.">
   </picture></a>
@@ -133,7 +133,7 @@
 
 <p>Working on a data-heavy app, a secure backend or an unusual browser interaction? Send me the problem you’re trying to solve and what you’ve tried so far.</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/ansh-garg-tech">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:PixelForge2207@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub/PixelForge">PixelForge</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/ansh-garg-tech">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:gargansh2207@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub/PixelForge">PixelForge</a> &nbsp; · &nbsp; <a href="https://github.com/Ansh-2007-hub?tab=repositories">All repositories</a></p>
 
 <details>
   <summary><strong>Profile in plain text</strong></summary>
@@ -146,6 +146,6 @@ I’m Ansh Garg, a B.Tech Computer Science student at BMU and founder of [PixelF
 - **[CircularX](https://github.com/Ansh-2007-hub/CircularX)** — Estimate the value of old electronics and plan a pickup using a sample catalogue.
 - **[Expense Quest](https://github.com/Ansh-2007-hub/Expense_Quest)** — Import a bank CSV and earn XP as you review transactions and spot duplicates.
 
-I also work on [Anveshi](https://github.com/Ansh-2007-hub/anveshi-), [AutoWeb](https://github.com/Ansh-2007-hub/AutoWeb) and [MediAlert](https://github.com/Ansh-2007-hub/MediAlert). [Email the studio](mailto:PixelForge2207@gmail.com).
+I also work on [Anveshi](https://github.com/Ansh-2007-hub/anveshi-), [AutoWeb](https://github.com/Ansh-2007-hub/AutoWeb) and [MediAlert](https://github.com/Ansh-2007-hub/MediAlert). [Email the studio](mailto:gargansh2207@gmail.com).
 
 </details>
