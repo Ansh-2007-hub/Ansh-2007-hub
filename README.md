@@ -38,9 +38,28 @@
 <p>
   <picture>
     <source media="(max-width: 680px)" srcset="./assets/night-train-mobile.svg">
-    <img src="./assets/night-train.svg" width="100%" alt="A night train carries four steps from git init through build and test to git push.">
+    <img src="./assets/night-train.svg" width="100%" alt="Midnight Project Express. Nine carriages, one per public project, led by @Ansh-2007-hub.">
   </picture>
 </p>
+
+<h2>Departure board</h2>
+
+<p>Choose a carriage by number or open a project directly. Each row includes a closer look at the code.</p>
+
+<table>
+<thead><tr><th>Carriage</th><th>Project guide</th></tr></thead>
+<tbody>
+<tr><td><code>01</code> <strong><a href="https://github.com/Ansh-2007-hub/ULTRON">ULTRON</a></strong></td><td>Voice and gesture control for a 3D orb.<br><details><summary>Technical details</summary><p><strong>Next.js, Three.js, MediaPipe</strong></p><p>The tracker uses one pinch to rotate the orb and two to zoom.</p></details></td></tr>
+<tr><td><code>02</code> <strong><a href="https://github.com/Ansh-2007-hub/CircularX">CircularX</a></strong></td><td>An e-waste demo from device valuation to pickup.<br><details><summary>Technical details</summary><p><strong>React, Express, Leaflet</strong></p><p>A sample catalogue estimates device value. A booking creates a QR code for hub check-in.</p></details></td></tr>
+<tr><td><code>03</code> <strong><a href="https://github.com/Ansh-2007-hub/Expense_Quest">Expense Quest</a></strong></td><td>A bank CSV becomes a quest with XP for each review.<br><details><summary>Technical details</summary><p><strong>React, Node.js, MongoDB</strong></p><p>The importer checks dates and duplicate rows before the reporting pipeline groups expenses.</p></details></td></tr>
+<tr><td><code>04</code> <strong><a href="https://github.com/Ansh-2007-hub/AutoWeb">AutoWeb</a></strong></td><td>Turn a brief into an editable website.<br><details><summary>Technical details</summary><p><strong>React, Tailwind CSS, Base44</strong></p><p>Generated sections can be rearranged and exported together in one HTML file.</p></details></td></tr>
+<tr><td><code>05</code> <strong><a href="https://github.com/Ansh-2007-hub/anveshi-">Anveshi</a></strong></td><td>NCERT chapter videos and quizzes in three languages.<br><details><summary>Technical details</summary><p><strong>TypeScript, React, Gemini</strong></p><p>The app saves quiz attempts locally so students can compare results by chapter.</p></details></td></tr>
+<tr><td><code>06</code> <strong><a href="https://github.com/Ansh-2007-hub/MediAlert">MediAlert</a></strong></td><td>Shared medication schedules, dose logs and refill lists.<br><details><summary>Technical details</summary><p><strong>React, Tailwind CSS, Base44</strong></p><p>A household dashboard brings member schedules and refill reminders together.</p></details></td></tr>
+<tr><td><code>07</code> <strong><a href="https://github.com/Ansh-2007-hub/PixelForge">PixelForge</a></strong></td><td>My solo studio for web apps, AI and automation.<br><details><summary>Technical details</summary><p><strong>HTML, CSS, JavaScript, Three.js</strong></p><p>A capped frame rate keeps the particle background from rendering more often than necessary.</p></details></td></tr>
+<tr><td><code>08</code> <strong><a href="https://github.com/Ansh-2007-hub/classroom-auto-solver">Classroom Auto-Solver</a></strong></td><td>A browser extension for Google Classroom assignments.<br><details><summary>Technical details</summary><p><strong>Chrome Manifest V3, JavaScript, Google Drive</strong></p><p>The extension reads assignment instructions and attached worksheets, generates answers and submits the work.</p></details></td></tr>
+<tr><td><code>09</code> <strong><a href="https://github.com/Ansh-2007-hub/backend_tutorial">Backend Tutorial</a></strong></td><td>A small API for accounts and posts.<br><details><summary>Technical details</summary><p><strong>Express, MongoDB, Mongoose, bcrypt</strong></p><p>Follow a request from an authentication route to a database operation for a post.</p></details></td></tr>
+</tbody>
+</table>
 
 <h2>Inside three projects</h2>
 
@@ -113,6 +132,22 @@
 
 <p><strong><a href="https://github.com/Ansh-2007-hub/MediAlert">MediAlert</a></strong> brings reminders, dose logs and refill lists into one app. The <a href="https://github.com/Ansh-2007-hub/MediAlert/blob/main/src/pages/FamilyDashboard.jsx">family dashboard</a> lets people switch between household members and see their schedules and goals.</p>
 
+<h2>GitHub snapshot</h2>
+
+<p>
+  <a href="https://github.com/Ansh-2007-hub?tab=repositories"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/dashboard-mobile.svg">
+    <img src="./assets/dashboard.svg" width="100%" alt="9 public projects by primary language. 7 JavaScript and 2 TypeScript. 3 each in web and automation, everyday tools, and learning and experiments.">
+  </picture></a>
+</p>
+
+<details>
+  <summary><strong>How I grouped the projects</strong></summary>
+
+<p><strong>Web and automation</strong> · AutoWeb, PixelForge, Classroom Auto-Solver</p><p><strong>Everyday tools</strong> · CircularX, Expense Quest, MediAlert</p><p><strong>Learning and experiments</strong> · Anveshi, ULTRON, Backend Tutorial</p><p>This December 2026 snapshot counts each project once by its primary language on GitHub. The profile repository is excluded.</p>
+
+</details>
+
 <h2>My toolkit</h2>
 
 <p>
@@ -153,6 +188,13 @@ I’m Ansh Garg, a B.Tech Computer Science student at BMU and founder of [PixelF
 - **[CircularX](https://github.com/Ansh-2007-hub/CircularX)** — Estimate the value of old electronics and plan a pickup using a sample catalogue.
 - **[Expense Quest](https://github.com/Ansh-2007-hub/Expense_Quest)** — Import a bank CSV and earn XP as you review transactions and spot duplicates.
 
-I also work on [Anveshi](https://github.com/Ansh-2007-hub/anveshi-), [AutoWeb](https://github.com/Ansh-2007-hub/AutoWeb) and [MediAlert](https://github.com/Ansh-2007-hub/MediAlert). [Email the studio](mailto:gargansh2207@gmail.com).
+I also work on [Anveshi](https://github.com/Ansh-2007-hub/anveshi-), [AutoWeb](https://github.com/Ansh-2007-hub/AutoWeb), [MediAlert](https://github.com/Ansh-2007-hub/MediAlert), [Classroom Auto-Solver](https://github.com/Ansh-2007-hub/classroom-auto-solver) and [Backend Tutorial](https://github.com/Ansh-2007-hub/backend_tutorial). [Email the studio](mailto:gargansh2207@gmail.com).
 
 </details>
+
+<p>
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/last-stop-mobile.svg">
+    <img src="./assets/last-stop.svg" width="100%" alt="From git init to global impact: Build to inspire.">
+  </picture>
+</p>
