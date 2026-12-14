@@ -35,6 +35,13 @@
 
 <p><strong>Cybersecurity.</strong> I write tests for the requests an app should reject. In Expense Quest, I check that <a href="https://github.com/Ansh-2007-hub/Expense_Quest/blob/main/backend/test/upload-validation.test.js">signed-out users can’t upload statements</a> and that <a href="https://github.com/Ansh-2007-hub/Expense_Quest/blob/main/backend/test/security.test.js">repeated login attempts trigger rate limits</a>.</p>
 
+<p>
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/night-train-mobile.svg">
+    <img src="./assets/night-train.svg" width="100%" alt="A night train carries four steps from git init through build and test to git push.">
+  </picture>
+</p>
+
 <h2>Inside three projects</h2>
 
 <p>
